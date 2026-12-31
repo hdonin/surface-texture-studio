@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.0] - 2026-12-31
+
+### Added
+- **Multi-AI Heightmap & Stamp Studio**: Generate seamless 3D surface textures or bold raised 3D medallion stamps from text prompts—or convert uploaded photos into 3D depth maps—using 6 AI providers including free-tier Cloudflare Workers AI, Local Ollama, Google Gemini, OpenAI, Pollinations.ai, and Hugging Face.
+- **Installed Texture Packs Browser**: Automatically discovers textures from your installed local and Orca Cloud texture packs (plus an optional custom folder) and applies them directly to 3D models in one click.
+- **Personal Texture Library (#37+)**: Save custom heightmaps and AI-generated stamps to a persistent personal library that survives plugin updates and restores each texture's projection and smoothing settings.
+- **Auto-Fit Chamfer-Safe Stamps**: Automatically scales and centers Top and Front stamps with a 12% margin so raised logos and medallions stay cleanly inside beveled edges, with optional manual scaling up to 200 mm.
+- **Auto-Seamless Blending & FDM Smooth**: Built-in seamless edge blending and adjustable relief smoothing (`0.0–3.0 px`) keep displaced surfaces clean and easy to slice.
+- **Native Configuration Panel & Upfront Permissions**: Configure AI providers, auto-save folders, custom export folders, extra pack folders, theme, and language in OrcaSlicer's **Plugins → Configuration** panel, with a single combined permission prompt when activating the plugin.
+
+### Improved
+- Refined Light and Dark mode contrast across menus, dropdowns, and configuration panels.
+- Replaced incompatible icons for crisp display on Windows, macOS, and Linux.
+- Expanded all 7 languages (`EN`, `PT`, `ES`, `DE`, `FR`, `ZH`, `JA`) to cover every texture name, category, AI studio control, library action, and configuration setting.
+
 ## [1.0.0] - 2026-12-27
 
 ### Added
